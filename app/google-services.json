@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875657524493",
+    "project_id": "foodapp123-f325a",
+    "storage_bucket": "foodapp123-f325a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875657524493:android:333aef24bc91b75e922c44",
+        "android_client_info": {
+          "package_name": "com.example.foodapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5s1T6LMp5IxH6MPrnbfc762rNw8JllBo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
